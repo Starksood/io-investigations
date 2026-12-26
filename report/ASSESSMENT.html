@@ -1,0 +1,307 @@
+<!doctype html><html><head><meta charset='utf-8'><title>IO Assessment</title><style>
+@page { size: letter; margin: 0.55in 0.55in; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: #1f2328;
+  font-size: 9.5pt;
+  line-height: 1.42;
+  max-width: 100%;
+  margin: 0;
+}
+h1 { font-size: 16pt; margin: 0 0 6px 0; color: #0b2545; border-bottom: 2px solid #0b2545; padding-bottom: 4px; }
+h2 { font-size: 11.5pt; margin: 14px 0 5px 0; color: #0b2545; border-bottom: 1px solid #d0d7de; padding-bottom: 2px; page-break-after: avoid; }
+h3 { font-size: 10pt; margin: 10px 0 4px 0; color: #1f2328; page-break-after: avoid; }
+p { margin: 4px 0 6px 0; }
+ul { margin: 4px 0 8px 18px; padding: 0; }
+li { margin: 2px 0; }
+hr { border: none; border-top: 1px solid #d8dee4; margin: 10px 0; }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 8.3pt;
+  background: #f3f4f6;
+  padding: 1px 3px;
+  border-radius: 3px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 6px 0 10px 0;
+  font-size: 8.2pt;
+  page-break-inside: avoid;
+}
+th, td {
+  border: 1px solid #d0d7de;
+  padding: 4px 6px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #f6f8fa; font-weight: 600; color: #0b2545; }
+figure { margin: 8px 0 10px 0; text-align: center; page-break-inside: avoid; }
+figure img { width: 100%; max-height: 4.1in; object-fit: contain; border: 1px solid #e1e4e8; border-radius: 4px; }
+</style></head><body><h1>Unclassified Threat Assessment: Synchronized URL Amplification in Disclosed State-Backed Archives</h1>
+<p><strong>Date:</strong> 2026-12-26</p>
+<p><strong>Classification:</strong> Unclassified // Public Archive Analysis</p>
+<p><strong>Pipeline:</strong> <code>io-investigations</code> v1 (<code>make fetch &amp;&amp; make ingest &amp;&amp; make detect &amp;&amp; make verify</code>)</p>
+<p><strong>Datasets:</strong> FiveThirtyEight / Clemson IRA Archive (2,944,815 posts, 2,843 actors) &amp; EUvsDisinfo (14,497 claim/debunk records)</p>
+<hr />
+<h2>Bottom Line Up Front (BLUF)</h2>
+<p>Automated time-window URL co-posting analysis (<code>300s</code> window, <code>&gt;=5</code> shared events per account pair) across 2.94M disclosed Internet Research Agency (IRA) posts surfaces <strong>19,851 synchronized edges</strong> (<strong>709,441 co-post events</strong>; <strong>6,982.41 edges per 1,000 actors</strong>) organized into tightly compartmentalized persona clusters. <strong>99.5% of detected edges (19,744 / 19,851) remain within the same operational account category</strong>, with only <strong>107 cross-category edges (0.5%)</strong> — indicating strong operational separation between distinct target audiences and functional roles.</p>
+<p>Run with the <strong>exact same detector parameters</strong> against an external public-interest election control (<code>SMAPPNYU/twitter_elections_public_interest</code>: <strong>176,723 posts, 1,984 hashed actors</strong>), the detector produced <strong>0 synchronized edges (0.00 per 1,000 actors)</strong>.</p>
+<p>Separately, <strong>25/25</strong> geopolitical claim/debunk pairs from EUvsDisinfo were serialized with verified <strong>SHA-256 + byte-offset provenance receipts</strong> (<code>sha256:ed231df76321df03...</code>), the top 10 detected clusters were exported into a validated <strong>STIX 2.1 bundle (27 objects, 0 dangling relationships)</strong> mapped conservatively to three directly evidenced DISARM techniques, and live adjudication via <strong><code>fireweed-mcp</code> (<code>v0.5.0</code>)</strong> deterministically admitted a grounded <code>C010</code> claim while refusing an over-claimed foreign-ministry attribution (<code>asserts_more_than_evidence</code>).</p>
+<hr />
+<h2>IRA Archive vs. External Control (Identical Detector)</h2>
+<table><thead><tr>
+<th>Corpus</th>
+<th>Posts</th>
+<th>Actors</th>
+<th>Synchronized Edges</th>
+<th>Co-Post Events</th>
+<th>Edges / 1k Actors</th>
+</tr></thead><tbody>
+<tr>
+<td><strong>IRA Archive</strong> (FiveThirtyEight/Clemson)</td>
+<td>2,944,815</td>
+<td>2,843</td>
+<td><strong>19,851</strong></td>
+<td>709,441</td>
+<td><strong>6,982.41</strong></td>
+</tr>
+<tr>
+<td><strong>External Control</strong> (<code>SMAPPNYU</code> public-interest election tweets)</td>
+<td>176,723</td>
+<td>1,984</td>
+<td><strong>0</strong></td>
+<td>0</td>
+<td><strong>0.00</strong></td>
+</tr>
+</tbody></table>
+<hr />
+<h2>Key Telemetry &amp; Corpus Coverage</h2>
+<table><thead><tr>
+<th>Account Category</th>
+<th>Posts</th>
+<th>Actors</th>
+<th>Posts with URL</th>
+<th>% with URL</th>
+</tr></thead><tbody>
+<tr>
+<td><code>NonEnglish</code></td>
+<td>820,802</td>
+<td>1,473</td>
+<td>737,676</td>
+<td>89.9%</td>
+</tr>
+<tr>
+<td><code>RightTroll</code></td>
+<td>710,280</td>
+<td>630</td>
+<td>538,311</td>
+<td>75.8%</td>
+</tr>
+<tr>
+<td><code>NewsFeed</code></td>
+<td>598,223</td>
+<td>54</td>
+<td>322,609</td>
+<td>53.9%</td>
+</tr>
+<tr>
+<td><code>LeftTroll</code></td>
+<td>427,141</td>
+<td>233</td>
+<td>306,324</td>
+<td>71.7%</td>
+</tr>
+<tr>
+<td><code>HashtagGamer</code></td>
+<td>241,786</td>
+<td>112</td>
+<td>60,671</td>
+<td>25.1%</td>
+</tr>
+<tr>
+<td><code>Commercial</code></td>
+<td>121,904</td>
+<td>6</td>
+<td>119,154</td>
+<td>97.7%</td>
+</tr>
+<tr>
+<td><code>Unknown</code></td>
+<td>13,539</td>
+<td>211</td>
+<td>10,152</td>
+<td>75.0%</td>
+</tr>
+<tr>
+<td><code>Fearmonger</code></td>
+<td>11,140</td>
+<td>124</td>
+<td>4,468</td>
+<td>40.1%</td>
+</tr>
+</tbody></table>
+<hr />
+<h2>Top Coordinated Clusters Detected</h2>
+<figure><img src="file:///Users/CIM/Downloads/io-investigations/data/processed/detection/cluster_network.png" alt="IRA Synchronized URL Co-Posting Network" /></figure>
+<table><thead><tr>
+<th>Cluster</th>
+<th>Nodes</th>
+<th>Edges</th>
+<th>Synchronized Co-Posts</th>
+<th>Density</th>
+<th>Primary Category</th>
+<th>Notable Handles</th>
+</tr></thead><tbody>
+<tr>
+<td><code>C001</code></td>
+<td>825</td>
+<td>14,869</td>
+<td>109,471</td>
+<td>0.0437</td>
+<td><code>NonEnglish</code></td>
+<td><code>ZUBOVNIK</code>, <code>OHMYGODKOVAL</code>, <code>OH_MISSPIZZA</code></td>
+</tr>
+<tr>
+<td><code>C002</code></td>
+<td>112</td>
+<td>761</td>
+<td>12,081</td>
+<td>0.1224</td>
+<td><code>RightTroll</code></td>
+<td><code>JEANNEMCCARTHY0</code>, <code>KATERITTERRRR</code>, <code>MICHELLEARRY</code></td>
+</tr>
+<tr>
+<td><code>C003</code></td>
+<td>106</td>
+<td>1,030</td>
+<td>33,435</td>
+<td>0.1851</td>
+<td><code>LeftTroll</code></td>
+<td><code>CHESPLAYSCHESS</code>, <code>ARM_2_ALAN</code>, <code>GUILLNAVARRETE</code></td>
+</tr>
+<tr>
+<td><code>C004</code></td>
+<td>74</td>
+<td>455</td>
+<td>3,530</td>
+<td>0.1685</td>
+<td><code>NonEnglish</code></td>
+<td><code>KATKA_HERO</code>, <code>KYRILL_MOTO</code>, <code>GRIGA_BASH</code></td>
+</tr>
+<tr>
+<td><code>C005</code></td>
+<td>70</td>
+<td>699</td>
+<td>13,983</td>
+<td>0.2894</td>
+<td><code>HashtagGamer</code></td>
+<td><code>WORLDOFHASHTAGS</code>, <code>DANAGEEZUS</code>, <code>CHRIXMORGAN</code></td>
+</tr>
+<tr>
+<td><code>C006</code></td>
+<td>46</td>
+<td>535</td>
+<td>15,284</td>
+<td>0.5169</td>
+<td><code>NonEnglish</code></td>
+<td><code>DENN_NIKITIN</code>, <code>MED_HARLEY</code>, <code>MILIMILLENNIUM</code></td>
+</tr>
+<tr>
+<td><code>C007</code></td>
+<td>39</td>
+<td>619</td>
+<td>11,340</td>
+<td>0.8354</td>
+<td><code>NonEnglish</code></td>
+<td><code>NOVOSTIVOLGA</code>, <code>NOVOSTIRND</code>, <code>NOVOSTIVRNEZH</code>, <code>NOVOSTIUF</code>, <code>NOVOSTICRIMEA</code></td>
+</tr>
+<tr>
+<td><code>C008</code></td>
+<td>38</td>
+<td>82</td>
+<td>1,431</td>
+<td>0.1166</td>
+<td><code>NonEnglish</code></td>
+<td><code>LEENILSLEE</code>, <code>MARKBERER</code>, <code>LALAMICKYY</code></td>
+</tr>
+<tr>
+<td><code>C009</code></td>
+<td>26</td>
+<td>104</td>
+<td>691</td>
+<td>0.3200</td>
+<td><code>NonEnglish</code></td>
+<td><code>TODAYINSYRIA</code>, <code>SABIRMUHMUH1</code>, <code>IBRAHIMYUSSIF21</code></td>
+</tr>
+<tr>
+<td><code>C010</code></td>
+<td>25</td>
+<td>275</td>
+<td>475,967</td>
+<td>0.9167</td>
+<td><code>RightTroll</code></td>
+<td><code>BEEBCLAPTT</code>, <code>CAMELIISRT</code>, <code>CECIIISTATS</code>, <code>ELLASTRS</code></td>
+</tr>
+</tbody></table>
+<h3>Notable Cluster Profiles</h3>
+<ul>
+<li><strong><code>C010</code> (Automated Amplification Clique):</strong> 25 <code>RightTroll</code> accounts operating at <strong>0.9167 graph density</strong> generated <strong>475,967</strong> synchronized co-posting events — an outlier amplification ring well suited for immediate rate-limit and co-share triage.</li>
+<li><strong><code>C007</code> (Regional News-Mirroring Network):</strong> 39 <code>NonEnglish</code> accounts (<code>NOVOSTIVOLGA</code>, <code>NOVOSTIRND</code>, <code>NOVOSTIVRNEZH</code>, <code>NOVOSTIUF</code>, <code>NOVOSTICRIMEA</code>) at <strong>0.8354 density</strong>, consistent with geo-branded local-news persona packaging.</li>
+<li><strong><code>C009</code> (Syria-Focused Conflict Cluster):</strong> 26 <code>NonEnglish</code> accounts centered on Syria conflict framing (<code>TODAYINSYRIA</code>, etc.) operating separately from domestic US persona clusters.</li>
+</ul>
+<hr />
+<h2>DISARM Framework Mapping (Evidence-Bound)</h2>
+<p>Only techniques directly supported by observed telemetry are included; broader narrative/planning tactics requiring off-platform visibility are intentionally omitted.</p>
+<table><thead><tr>
+<th>DISARM ID</th>
+<th>Technique</th>
+<th>Supporting Evidence</th>
+<th>Confidence</th>
+</tr></thead><tbody>
+<tr>
+<td><code>T0049</code></td>
+<td>Flooding the Information Space</td>
+<td>High-volume synchronized URL co-posting within <code>300s</code> windows (<code>C010</code>: 475,967 events, density <code>0.9167</code>).</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>T0084</code></td>
+<td>Amplify Existing Narrative</td>
+<td>Repeated multi-account co-sharing of identical URLs (<code>&gt;=5</code> co-post events across 19,851 edges).</td>
+<td>High</td>
+</tr>
+<tr>
+<td><code>T0042</code></td>
+<td>Develop Persona / Establish Assets</td>
+<td>99.5% within-category compartmentalization; distinct regional <code>NOVOSTI*</code> persona cluster (<code>C007</code>).</td>
+<td>Medium–High</td>
+</tr>
+</tbody></table>
+<hr />
+<h2>Verification &amp; Provenance Artifacts</h2>
+<ul>
+<li><strong>Source Integrity:</strong> Every ingested CSV is SHA-256 hashed in the DuckDB <code>sources</code> table (14 sources total).</li>
+<li><strong>Byte-Offset Claim Receipts (<code>data/processed/verification/fmp_snapshot.json</code>):</strong> 25/25 EUvsDisinfo claim/debunk records verified by re-hashing <code>evidence_corpus.txt</code> (<code>sha256:ed231df76321df03...</code>) and slicing exact <code>[byte_start:byte_end]</code> ranges.</li>
+<li><strong>STIX 2.1 Bundle (<code>data/processed/verification/stix_bundle.json</code>):</strong> 27 validated STIX 2.1 objects (<code>campaign</code>, <code>identity</code> with <code>identity_class: &quot;group&quot;</code>, <code>attack-pattern</code>, <code>relationship</code>) with 0 dangling references.</li>
+<li><strong>Live <code>fireweed-mcp</code> (<code>v0.5.0</code>) Adjudication (<code>data/processed/verification/fireweed_live_demo.json</code>):</strong></li>
+<li>Grounded <code>C010</code> claim (<code>25 RightTroll accounts with density 0.9167</code>) → <strong><code>ADMITTED</code></strong> (<code>grounded_verbatim</code>).</li>
+<li>Over-claimed attribution (<code>funded directly by a foreign ministry</code>) → <strong><code>REFUSED (asserts_more_than_evidence)</code></strong>.</li>
+<li>Standard-name erasure (<code>Alex Rivera</code>) → <strong><code>ERASED — certificate issued</code></strong> (<code>hmac-sha256:4ab89e92635d...</code>, <code>nodes in closure: 1</code>, <code>every probe abstains: True</code>, <code>bystanders surviving: 2</code>, <code>content key destroyed: True</code>, state <code>sha256:e5d4a42b406… -&gt; sha256:548a4a0dac5…</code>).</li>
+<li>Dogfooding catch: <code>remember</code> admitted a claim about alphanumeric handle <code>ControlUser42</code>, yet <code>forget(&quot;ControlUser42&quot;)</code> returned <em>&quot;no subject matching &#x27;ControlUser42&#x27; is present&quot;</em> — documented in <code>LIMITATIONS.md</code> as a real handle-extraction gap for social-media usernames.</li>
+</ul>
+<hr />
+<h2>Confidence Levels &amp; Intelligence Gaps</h2>
+<ul>
+<li><strong>High Confidence:</strong> Co-posting synchrony, cluster densities, within-category edge ratios, and <code>0</code> false-positive edges on the <code>SMAPPNYU</code> public-interest election control.</li>
+<li><strong>Key Gap (Citizen-Level Breaking-News Control):</strong> <code>SMAPPNYU</code> reflects politicians and public-interest organizations rather than ordinary breaking-news citizens. Access to the Indiana University OSoMe 26-campaign IO + organic citizen control archive (<code>10.5281/zenodo.14141549</code>) has been requested and remains the planned v1.1 upgrade.</li>
+<li><strong>Key Gap (Cross-Dataset Linkage):</strong> IRA tweets (historical Twitter archive) and EUvsDisinfo claims (pro-Kremlin media debunks) are currently analyzed as separate evidence streams inside the same DuckDB database rather than entity-linked across identical campaigns.</li>
+</ul>
+<hr />
+<h2>Platform &amp; Blue-Team Mitigations</h2>
+<ul>
+<li><strong>Co-share velocity detection:</strong> Flag account cliques exceeding sustained synchronized URL co-posting density (e.g., <code>C010</code>&#x27;s <code>0.9167</code> clique density) for human-in-the-loop review rather than relying on content classifiers alone.</li>
+<li><strong>Domain/persona-prefix clustering:</strong> Group newly registered accounts sharing geo-branded naming templates (<code>NOVOSTI*</code>) plus overlapping URL schedules.</li>
+<li><strong>Human-in-the-loop escalation:</strong> Route borderline or low-URL-coverage categories (such as <code>HashtagGamer</code>, 25.1% URL rate) to secondary text/hashtag behavioral checks instead of applying automated takedowns from URL telemetry alone.</li>
+<li><strong>Selective subject erasure:</strong> When extending detection to live/mixed organic datasets, apply receipted erasure (<code>fireweed-mcp</code>&#x27;s <code>forget</code>) to unattributed bystander accounts so investigations preserve auditability without retaining innocent users&#x27; data.</li>
+</ul></body></html>

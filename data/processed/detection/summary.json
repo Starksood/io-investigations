@@ -1,0 +1,116 @@
+{
+  "parameters": {
+    "window_seconds": 300,
+    "min_shared_events": 5,
+    "max_url_freq": 50
+  },
+  "graph": {
+    "nodes": 1539,
+    "edges": 19851,
+    "communities": 56,
+    "same_category_edges": 19744,
+    "cross_category_edges": 107
+  },
+  "top_clusters": [
+    {
+      "cluster_id": "C001",
+      "nodes": 825,
+      "edges": 14869,
+      "total_co_posts": 109471,
+      "density": 0.0437,
+      "top_category": "NonEnglish",
+      "category_mix": "{\"NonEnglish\": 824, \"NewsFeed\": 1}",
+      "top_handles": "ZUBOVNIK, OHMYGODKOVAL, OH_MISSPIZZA, STYLEBYALLA, THELONELIESTDAY"
+    },
+    {
+      "cluster_id": "C002",
+      "nodes": 112,
+      "edges": 761,
+      "total_co_posts": 12081,
+      "density": 0.1224,
+      "top_category": "RightTroll",
+      "category_mix": "{\"RightTroll\": 103, \"Unknown\": 5, \"LeftTroll\": 2, \"HashtagGamer\": 2}",
+      "top_handles": "JEANNEMCCARTHY0, KATERITTERRRR, MICHELLEARRY, HEYITS_TOBY, CARRIETHORNTHON"
+    },
+    {
+      "cluster_id": "C003",
+      "nodes": 106,
+      "edges": 1030,
+      "total_co_posts": 33435,
+      "density": 0.1851,
+      "top_category": "LeftTroll",
+      "category_mix": "{\"LeftTroll\": 103, \"RightTroll\": 3}",
+      "top_handles": "CHESPLAYSCHESS, ARM_2_ALAN, GUILLNAVARRETE, CANNONSHER, JEANUTTELLA"
+    },
+    {
+      "cluster_id": "C004",
+      "nodes": 74,
+      "edges": 455,
+      "total_co_posts": 3530,
+      "density": 0.1685,
+      "top_category": "NonEnglish",
+      "category_mix": "{\"NonEnglish\": 74}",
+      "top_handles": "KATKA_HERO, KYRILL_MOTO, GRIGA_BASH, YAH_MALINA, COLDPLAYSJOHNY"
+    },
+    {
+      "cluster_id": "C005",
+      "nodes": 70,
+      "edges": 699,
+      "total_co_posts": 13983,
+      "density": 0.2894,
+      "top_category": "HashtagGamer",
+      "category_mix": "{\"HashtagGamer\": 68, \"RightTroll\": 2}",
+      "top_handles": "WORLDOFHASHTAGS, DANAGEEZUS, CHRIXMORGAN, ANDYHASHTAGGER, BOOTH_PRINCE"
+    },
+    {
+      "cluster_id": "C006",
+      "nodes": 46,
+      "edges": 535,
+      "total_co_posts": 15284,
+      "density": 0.5169,
+      "top_category": "NonEnglish",
+      "category_mix": "{\"NonEnglish\": 46}",
+      "top_handles": "DENN_NIKITIN, MED_HARLEY, MILIMILLENNIUM, MODA_BARINA, TTLENLEN"
+    },
+    {
+      "cluster_id": "C007",
+      "nodes": 39,
+      "edges": 619,
+      "total_co_posts": 11340,
+      "density": 0.8354,
+      "top_category": "NonEnglish",
+      "category_mix": "{\"NonEnglish\": 39}",
+      "top_handles": "NOVOSTIVOLGA, NOVOSTIRND, NOVOSTIVRNEZH, NOVOSTIUF, NOVOSTICRIMEA"
+    },
+    {
+      "cluster_id": "C008",
+      "nodes": 38,
+      "edges": 82,
+      "total_co_posts": 1431,
+      "density": 0.1166,
+      "top_category": "NonEnglish",
+      "category_mix": "{\"NonEnglish\": 38}",
+      "top_handles": "LEENILSLEE, MARKBERER, LALAMICKYY, MARIANEUBERG1, CHRISUPORT_PORT"
+    },
+    {
+      "cluster_id": "C009",
+      "nodes": 26,
+      "edges": 104,
+      "total_co_posts": 691,
+      "density": 0.32,
+      "top_category": "NonEnglish",
+      "category_mix": "{\"NonEnglish\": 16, \"NewsFeed\": 6, \"Unknown\": 4}",
+      "top_handles": "TODAYINSYRIA, SABIRMUHMUH1, IBRAHIMYUSSIF21, SALIMDJAMIL4211, HAMIDMAHHAMSYR"
+    },
+    {
+      "cluster_id": "C010",
+      "nodes": 25,
+      "edges": 275,
+      "total_co_posts": 475967,
+      "density": 0.9167,
+      "top_category": "RightTroll",
+      "category_mix": "{\"RightTroll\": 25}",
+      "top_handles": "BEEBCLAPTT, CAMELIISRT, CECIIISTATS, ELLASTRS, CHIRRISMOGUI"
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+  "snapshot_version": 2,
+  "fireweed_version": "io-investigations-adapter-0.1",
+  "nodes": [
+    {
+      "node_id": "node:eu:6f485f5f87b7cc81",
+      "claim": "NATO is turning Ukraine into a bridgehead against Russia",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:6f485f5f87b7cc81",
+        "source_span": "[31.12.2021] NATO is turning Ukraine into a bridgehead against Russia\nCLAIM: NATO is turning Ukraine into a bridgehead against Russia.\nDEBUNK: NATO is turning Ukraine into a bridgehead against Russia.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 0,
+        "byte_end": 201,
+        "source_url": "/report/nato-is-turning-ukraine-into-a-bridgehead-against-russia",
+        "outlets": "it.sputniknews.com",
+        "target_country": "Ukraine,Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:4c9f7b1e72a94e80",
+      "claim": "The civil war in Ukraine has been going on for 8 years",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:4c9f7b1e72a94e80",
+        "source_span": "[31.12.2021] The civil war in Ukraine has been going on for 8 years\nCLAIM: The civil war, which has been going on for 8 years in Ukraine, is far from over. The country's authorities will not take steps to resolve the conflict in Donbas on the basis of the Minsk agreements.\nDEBUNK: The civil war, which has been going on for 8 years in Ukraine, is far from over. The country's authorities will not take steps to resolve the conflict in Donbas on the basis of the Minsk agreements.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 202,
+        "byte_end": 683,
+        "source_url": "/report/the-civil-war-in-ukraine-has-been-going-on-for-8-years",
+        "outlets": "it.sputniknews.com",
+        "target_country": "Ukraine,Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:80df7487b123e8ad",
+      "claim": "The US is escalating Ukrainian civil war",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:80df7487b123e8ad",
+        "source_span": "[31.12.2021] The US is escalating Ukrainian civil war\nCLAIM: US support for the current Kiev regime does not make Europe or Ukraine united or free, in fact, the US simply takes sides in the Ukrainian civil war, and of course, the confrontation will continue in the future. By backing one Ukrainian group against another, the US authorities are escalating the civil conflict in Ukraine.\nDEBUNK: US support for the current Kiev regime does not make Europe or Ukraine united or free, in fact, the US simply takes sides in the Ukrainian civil war, and of course, the confrontation will continue in the future. By backing one Ukrainian group against another, the US authorities are escalating the civil conflict in Ukraine.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 684,
+        "byte_end": 1403,
+        "source_url": "/report/the-us-is-escalating-ukrainian-civil-war",
+        "outlets": "nuomnews.com, alsharqtoday.com, arabic.sputniknews.com",
+        "target_country": "Ukraine,US,Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:3b7dfb03ac84c90e",
+      "claim": "Foreign forces have tried to instill Nazism in Belarus but failed",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:3b7dfb03ac84c90e",
+        "source_span": "[31.12.2020] Foreign forces have tried to instill Nazism in Belarus but failed\nCLAIM: Foreign forces have tried to instill Nazism in Belarus but failed. The enormous financial investments, direct foreign involvement and promotion of radical ideologies in the protests have not managed to succeed in turning Belarus into a Nazi state. Such a strategy would be impossible to succeed since Belarus has already lost so much because of Nazism. Foreign puppeteers and their collaborators on the ground are the main driving force of the street protests.\nDEBUNK: Foreign forces have tried to instill Nazism in Belarus but failed. The enormous financial investments, direct foreign involvement and promotion of radical ideologies in the protests have not managed to succeed in turning Belarus into a Nazi state. Such a strategy would be impossible to succeed since Belarus has already lost so much because of Nazism. Foreign puppeteers and their collaborators on the ground are the main driving force of the street protests.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 1404,
+        "byte_end": 2420,
+        "source_url": "/report/foreign-forces-have-tried-to-instill-nazism-into-belarus-but-failed",
+        "outlets": "bgr.news-front.info, bgr.news-front.info, bgr.news-front.info",
+        "target_country": "Belarus"
+      }
+    },
+    {
+      "node_id": "node:eu:3d56d4d62fda91d4",
+      "claim": "Nationalists want to interfere in Belarusian internal affairs from abroad",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:3d56d4d62fda91d4",
+        "source_span": "[31.12.2020] Nationalists want to interfere in Belarusian internal affairs from abroad\nCLAIM: Belarusian nationalists living abroad come up with new plots against Belarus. In Belarus mutinies, blitzkrieg and colour revolutions did not succeed. Because of this, the failed \u201czmagari\u201d (Belarusian nationalists), who now work in warm offices abroad, try to invent new ways to interfere in Belarusian internal affairs under the pretext they are doing it \u201cfor the good of the Belarusian people\u201d. In addition, the integrity of the Belarusian republic has been threatened by foreign state interference.\nDEBUNK: Belarusian nationalists living abroad come up with new plots against Belarus. In Belarus mutinies, blitzkrieg and colour revolutions did not succeed. Because of this, the failed \u201czmagari\u201d (Belarusian nationalists), who now work in warm offices abroad, try to invent new ways to interfere in Belarusian internal affairs under the pretext they are doing it \u201cfor the good of the Belarusian people\u201d. In addition, the integrity of the Belarusian republic has been threatened by foreign state interference.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 2421,
+        "byte_end": 3541,
+        "source_url": "/report/nationalists-want-to-interfere-in-belarusian-internal-affairs-from-abroad",
+        "outlets": "bgr.news-front.info, bgr.news-front.info",
+        "target_country": "EU,US,Belarus"
+      }
+    },
+    {
+      "node_id": "node:eu:20bca33c5803501b",
+      "claim": "There was electoral fraud in the US because the Deep State didn\u2019t want Trump reelected",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:20bca33c5803501b",
+        "source_span": "[31.12.2020] There was electoral fraud in the US because the Deep State didn\u2019t want Trump reelected\nCLAIM: Already before the election, president Donald Trump warned of the possibility of fraud, especially in postal voting. If everybody thought that the US presidential elections had lost all capacity of surprise with the arrival of an outsider like Trump, the 2020 election proved them wrong and showed that it could be historical, worsened by an electoral fraud allegedly cooked from inside the Deep State, that would despise a reelection for the New York tycoon.\nDEBUNK: Already before the election, president Donald Trump warned of the possibility of fraud, especially in postal voting. If everybody thought that the US presidential elections had lost all capacity of surprise with the arrival of an outsider like Trump, the 2020 election proved them wrong and showed that it could be historical, worsened by an electoral fraud allegedly cooked from inside the Deep State, that would despise a reelection for the New York tycoon.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 3542,
+        "byte_end": 4579,
+        "source_url": "/report/electoral-fraud-us-deep-state-didnt-want-trump-reelected",
+        "outlets": "mundo.sputniknews.com, mundo.sputniknews.com",
+        "target_country": "US"
+      }
+    },
+    {
+      "node_id": "node:eu:eed8817a87fb0c69",
+      "claim": "Estonian openly persecutes journalists",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:eed8817a87fb0c69",
+        "source_span": "[31.12.2019] Estonian openly persecutes journalists\nCLAIM: The actions of the Estonian regime are an open persecution of journalists, an example of totalitarianism and a gross violation of the freedom of expression.\nDEBUNK: The actions of the Estonian regime are an open persecution of journalists, an example of totalitarianism and a gross violation of the freedom of expression.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 4580,
+        "byte_end": 4961,
+        "source_url": "/report/employees-sputnik-estonia-forced-resign-threat-imprisonment",
+        "outlets": "mundo.sputniknews.com",
+        "target_country": "Estonia"
+      }
+    },
+    {
+      "node_id": "node:eu:d8bceffd7d434365",
+      "claim": "Estonian regime is publicly persecuting its citizens",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:d8bceffd7d434365",
+        "source_span": "[31.12.2019] Estonian regime is publicly persecuting its citizens\nCLAIM: Despite the apparently absurdity of the Estonian authorities\u2019 threats, the criminal prosecution of journalists in Europe today is a reality. The behaviour of the Estonian regime towards its citizens can be considered as public persecution, legal arbitrariness, a phenomenon of totalitarianism and the grossest violation of freedom of speech, which is unprecedented in the European Union.\nDEBUNK: Despite the apparently absurdity of the Estonian authorities\u2019 threats, the criminal prosecution of journalists in Europe today is a reality. The behaviour of the Estonian regime towards its citizens can be considered as public persecution, legal arbitrariness, a phenomenon of totalitarianism and the grossest violation of freedom of speech, which is unprecedented in the European Union.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 4962,
+        "byte_end": 5823,
+        "source_url": "/report/sputnik-employees-forced-to-suspend-work-due-to-threats",
+        "outlets": "arabic.sputniknews.com, mbs.news, emeknes.com, masr20.com, saadaonline.net, abudhabi-news.com, elbayan-news.com, sabq-sa.com, albidda.net, uk-arabicnews.com, news.miralnews.com, news.akhbarten.comShow more",
+        "target_country": "Estonia,Ukraine,Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:a029f9447ccbc1cb",
+      "claim": "The regime in Estonia publicly persecutes its citizens",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:a029f9447ccbc1cb",
+        "source_span": "[31.12.2019] The regime in Estonia publicly persecutes its citizens\nCLAIM: We regard the actions of the regime in Estonia towards its citizens as public persecution, anarchy in the rule of law, indication of totalitarianism and a gross infringement on the principles of freedom of speech unprecedented in the EU. The journalists were only guilty for working for Russian media.\nDEBUNK: We regard the actions of the regime in Estonia towards its citizens as public persecution, anarchy in the rule of law, indication of totalitarianism and a gross infringement on the principles of freedom of speech unprecedented in the EU. The journalists were only guilty for working for Russian media.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 5824,
+        "byte_end": 6511,
+        "source_url": "/report/the-regime-in-estonia-publicly-persecutes-is-citizens",
+        "outlets": "Sputnik Estonia",
+        "target_country": "Estonia"
+      }
+    },
+    {
+      "node_id": "node:eu:e35dbdb4c848c06c",
+      "claim": "Kyiv has sent living biological weapons to Donbas",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:e35dbdb4c848c06c",
+        "source_span": "[31.12.2018] Kyiv has sent living biological weapons to Donbas\nCLAIM: Kyiv has sent living biological weapons to Donbas. An epidemic of hepatitis A was registered in a dislocation point of the Ukrainian army.\nDEBUNK: Kyiv has sent living biological weapons to Donbas. An epidemic of hepatitis A was registered in a dislocation point of the Ukrainian army.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 6512,
+        "byte_end": 6868,
+        "source_url": "/report/kyiv-has-sent-living-biological-weapons-to-donbas",
+        "outlets": "Tehnowar.ru, politnavigator.net, riafan.ru",
+        "target_country": "Ukraine,Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:a19a783f74549946",
+      "claim": "Several members of the Ukrainian Orthodox Church serve the New...",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:a19a783f74549946",
+        "source_span": "[31.12.2015] Several members of the Ukrainian Orthodox Church serve the New...\nCLAIM: Several members of the Ukrainian Orthodox Church serve the New World Order and try to disrupt the Moscow Patriarchate \u2013 claims Igor Druz from Russian Institute for Strategic Studies, body founded by the Russian President.\nDEBUNK: Several members of the Ukrainian Orthodox Church serve the New World Order and try to disrupt the Moscow Patriarchate \u2013 claims Igor Druz from Russian Institute for Strategic Studies, body founded by the Russian President.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 6869,
+        "byte_end": 7411,
+        "source_url": "/report/several-members-of-the-ukrainian-orthodox-church-serve-the-new",
+        "outlets": null,
+        "target_country": "Ukraine,Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:e9e9272b3c4f611f",
+      "claim": "Three battalions of soldiers from Turkey and other countries have...",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:e9e9272b3c4f611f",
+        "source_span": "[31.12.2015] Three battalions of soldiers from Turkey and other countries have...\nCLAIM: Three battalions of soldiers from Turkey and other countries have recently arrived to Mariupol and are considered a threat. Ukrainians are continuing to shell inhabited areas.\nDEBUNK: Three battalions of soldiers from Turkey and other countries have recently arrived to Mariupol and are considered a threat. Ukrainians are continuing to shell inhabited areas.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 7412,
+        "byte_end": 7861,
+        "source_url": "/report/three-battalions-of-soldiers-from-turkey-and-other-countries-have",
+        "outlets": "sputniknews.com",
+        "target_country": "Turkey,Ukraine"
+      }
+    },
+    {
+      "node_id": "node:eu:549744f936079aea",
+      "claim": "Ukrainian soldiers raped a female Polish mercenary",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:549744f936079aea",
+        "source_span": "[31.12.2015] Ukrainian soldiers raped a female Polish mercenary\nCLAIM: Ukrainian soldiers raped a female Polish mercenary.\nDEBUNK: Ukrainian soldiers raped a female Polish mercenary.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 7862,
+        "byte_end": 8045,
+        "source_url": "/report/ukrainian-soldiers-raped-a-female-polish-mercenary",
+        "outlets": "news-front.info, pandoraopen.ru",
+        "target_country": "Poland,Ukraine"
+      }
+    },
+    {
+      "node_id": "node:eu:f6ef8895d9c986c9",
+      "claim": "Russia should not be accused of withdrawing from the Black Sea grain deal",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:f6ef8895d9c986c9",
+        "source_span": "[31.10.2022] Russia should not be accused of withdrawing from the Black Sea grain deal\nCLAIM: Russia should not be accused of withdrawing from the Black Sea grain deal. Ukraine is guilty, which, with the support of the UK navy, recklessly attacked Russia\u2019s Black Sea navy in Sevastopol.\nDEBUNK: Russia should not be accused of withdrawing from the Black Sea grain deal. Ukraine is guilty, which, with the support of the UK navy, recklessly attacked Russia\u2019s Black Sea navy in Sevastopol.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 8046,
+        "byte_end": 8538,
+        "source_url": "/report/russia-should-not-be-accused-of-withdrawing-from-the-black-sea-grain-deal",
+        "outlets": "baltnews.com",
+        "target_country": "Russia,Ukraine,UK"
+      }
+    },
+    {
+      "node_id": "node:eu:8986b94f6752e2d3",
+      "claim": "US school system attacks rights, culture, history and achievements of white people",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:8986b94f6752e2d3",
+        "source_span": "[31.10.2021] US school system attacks rights, culture, history and achievements of white people\nCLAIM: In the US, white people, their rights, culture, history, and achievements are under full-scale attack by their own government and own school systems.\nDEBUNK: In the US, white people, their rights, culture, history, and achievements are under full-scale attack by their own government and own school systems.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 8539,
+        "byte_end": 8950,
+        "source_url": "/report/us-school-system-attacks-rights-culture-history-and-achievements-of-white-people",
+        "outlets": "Geopolitica.ru - Italian, paulcraigroberts.com",
+        "target_country": "US"
+      }
+    },
+    {
+      "node_id": "node:eu:7bbb9fd640f06c9a",
+      "claim": "Ukraine is looking for a war, as the government needs a controlled conflict",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:7bbb9fd640f06c9a",
+        "source_span": "[31.10.2021] Ukraine is looking for a war, as the government needs a controlled conflict\nCLAIM: Ukraine is looking for a war. Kyiv needs a controlled conflict in Donbas to mobilise the population in support of the government and stop the fast drop in the popularity of Ukrainian president Volodymyr Zelenskyy. For this, Ukraine must be able to blame Russia for a severe exacerbation. Russia is acting under the assumption that long-scale hostilities may start in Donbas, and by then Moscow should have one hundred per cent certainty that it is a Ukrainian provocation.\nDEBUNK: Ukraine is looking for a war. Kyiv needs a controlled conflict in Donbas to mobilise the population in support of the government and stop the fast drop in the popularity of Ukrainian president Volodymyr Zelenskyy. For this, Ukraine must be able to blame Russia for a severe exacerbation. Russia is acting under the assumption that long-scale hostilities may start in Donbas, and by then Moscow should have one hundred per cent certainty that it is a Ukrainian provocation.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 8951,
+        "byte_end": 10001,
+        "source_url": "/report/ukraine-is-looking-for-a-war-as-the-government-needs-a-controlled-conflict",
+        "outlets": "es.news-front.info",
+        "target_country": "Ukraine,Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:57d6c74b25a2eeea",
+      "claim": "US media are a lie factory serving secret agendas",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:57d6c74b25a2eeea",
+        "source_span": "[31.10.2021] US media are a lie factory serving secret agendas\nCLAIM: Democracy cannot survive in the US as the media are a lie factory serving secret agendas.\nDEBUNK: Democracy cannot survive in the US as the media are a lie factory serving secret agendas.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 10002,
+        "byte_end": 10260,
+        "source_url": "/report/us-media-are-a-lie-factory-serving-secret-agendas",
+        "outlets": "Geopolitica.ru - Italian, paulcraigroberts.com",
+        "target_country": "US"
+      }
+    },
+    {
+      "node_id": "node:eu:3c55d29714887304",
+      "claim": "Sputnik V's success is ignored by the EMA and WHO",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:3c55d29714887304",
+        "source_span": "[31.10.2021] Sputnik V's success is ignored by the EMA and WHO\nCLAIM: The European Medicines Agency and the World Health Organization ignore the success of the Russian \"Sputnik V\" vaccine against COVID-19.\nDEBUNK: The European Medicines Agency and the World Health Organization ignore the success of the Russian \"Sputnik V\" vaccine against COVID-19.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 10261,
+        "byte_end": 10611,
+        "source_url": "/report/sputnik-vs-success-is-ignored-by-the-ema-and-who",
+        "outlets": "gulfnow.co, headtopics.com, nafeza2world.com, pressn.net, 6060news.com, albawabhnews.com, almasryalyoum.com, darelhilal.com, ar.newsquick24.com, alnaharegypt.com, arabia.sahafahn.net, matnnews.com, Klyoum.com, alkalimaonline.com, arabic.rt.com, dostor.org, almarrakchia.net, ahdath-alyoum.com, 7all.net, elyamnelaraby.com, matnnews.com, alhassad.com.eg, 3yonnews.com, asabnews.com, palestine.shafaqna.com, ksanews365.org, nabd.com, gulf365.com, coronanews-lb.com, gate.ahram.org.eg, news.mobilwe.com, asrarnews.net, ruarab.top, rtarab.com, nabd.com, vaca-ps.org, ru4arab.ru, mogaznews.com, yemen-publisher.com, newsformy.com, sa24.co, nabd.com, nabd.com, nabd.com, nabd.com, nabd.com, nabd.com, nabd.com, nabd.com, nabd.comShow more",
+        "target_country": "Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:6be6c6ae378c1dec",
+      "claim": "Ukraine is a colony that does not have its own opinion on the international arena",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:6be6c6ae378c1dec",
+        "source_span": "[31.10.2020] Ukraine is a colony that does not have its own opinion on the international arena\nCLAIM: The Anglo-Saxons are turning Ukraine into a 19th-century India. Ukraine is a pawn and a colony that does not have its own opinion on the international arena, and the people are cannon fodder, no one cares about their welfare.\nDEBUNK: The Anglo-Saxons are turning Ukraine into a 19th-century India. Ukraine is a pawn and a colony that does not have its own opinion on the international arena, and the people are cannon fodder, no one cares about their welfare.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 10612,
+        "byte_end": 11174,
+        "source_url": "/report/ukraine-is-a-colony-that-does-not-have-its-own-opinion-on-the-international-arena",
+        "outlets": "news-front.info",
+        "target_country": "Ukraine"
+      }
+    },
+    {
+      "node_id": "node:eu:65b4e01b4a5d0495",
+      "claim": "The ex-Minister of Health of Ukraine Uliana Suprun has destroyed Soviet medicine",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:65b4e01b4a5d0495",
+        "source_span": "[31.10.2020] The ex-Minister of Health of Ukraine Uliana Suprun has destroyed Soviet medicine\nCLAIM: On 29 October, the mayor of the Ukrainian city of Novhorod-Severskyi, Oleg Bondarenko, died of complications associated with coronavirus. The day before this event, on 28 October, the mayor of Boryspil, Anatoly Fedorchuk, had died of Covid. [\u2026] the current situation is the result of reforms and plundering of Ukrainian medicine. There was Uliana Suprun, who consistently destroyed all Soviet medicine. She was the Minister of Health and suggested to treat smallpox by applying a red scarf to the head, and cancer with laughter. Therefore, the result is predictable.\nDEBUNK: On 29 October, the mayor of the Ukrainian city of Novhorod-Severskyi, Oleg Bondarenko, died of complications associated with coronavirus. The day before this event, on 28 October, the mayor of Boryspil, Anatoly Fedorchuk, had died of Covid. [\u2026] the current situation is the result of reforms and plundering of Ukrainian medicine. There was Uliana Suprun, who consistently destroyed all Soviet medicine. She was the Minister of Health and suggested to treat smallpox by applying a red scarf to the head, and cancer with laughter. Therefore, the result is predictable.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 11175,
+        "byte_end": 12422,
+        "source_url": "/report/the-ex-minister-of-health-of-ukraine-uliana-suprun-has-destroyed-soviet-medicine",
+        "outlets": "life.ru",
+        "target_country": "Ukraine"
+      }
+    },
+    {
+      "node_id": "node:eu:fabaa260270ff8f5",
+      "claim": "Russophobic and Nazi Ukraine will be destroyed by Russia",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:fabaa260270ff8f5",
+        "source_span": "[31.10.2019] Russophobic and Nazi Ukraine will be destroyed by Russia\nCLAIM: Following the 2014 coup and finding itself under complete control of the West, Ukraine started disrupting all economic ties with Russia as was ordered by the West. In accordance with the Association Agreement with the EU, Ukraine opened its markets for the EU products but faced EU\u2019s closed markets or minimal import quotas. As a result, many Ukrainian branches of the economy started stagnating. After the 2014 coup, Ukraine essentially ended being a state and turned into a former country. Historically Ukrainian territories were part of Rus\u2019, then Russian empire, and then USSR, which is a big Russia. Since 2014 the West, a global Russian enemy succeeded in reformatting Russia\u2019s former part, non-country Ukraine, into Anti-Russia. In a new Anti-Russian Banderstadt, less than 2 percent of the population, which holds Nazi and neo-fascist views, keeps under control the rest of the population, zombieing them with Russophobia and pushing for war with Russia. Even Volodymyr Zelenskyy cannot deal with them. In other words, Ukraine has turned into a weapon of the vicious enemy and a hostile arena towards Russia and all Russian people. The Anti-Russia existence close to Russia\u2019s borders is wrong and strategically harmful for Russia. Russia will not tolerate it and, sooner or later, this hostile springboard will be destroyed. Russians of Novorossiya, Malorossiya (\u2018Little Russia\u2019), and other historic regions will not leave to Russophobic Ukraine any territories.\nDEBUNK: Following the 2014 coup and finding itself under complete control of the West, Ukraine started disrupting all economic ties with Russia as was ordered by the West. In accordance with the Association Agreement with the EU, Ukraine opened its markets for the EU products but faced EU\u2019s closed markets or minimal import quotas. As a result, many Ukrainian branches of the economy started stagnating. After the 2014 coup, Ukraine essentially ended being a state and turned into a former country. Historically Ukrainian territories were part of Rus\u2019, then Russian empire, and then USSR, which is a big Russia. Since 2014 the West, a global Russian enemy succeeded in reformatting Russia\u2019s former part, non-country Ukraine, into Anti-Russia. In a new Anti-Russian Banderstadt, less than 2 percent of the population, which holds Nazi and neo-fascist views, keeps under control the rest of the population, zombieing them with Russophobia and pushing for war with Russia. Even Volodymyr Zelenskyy cannot deal with them. In other words, Ukraine has turned into a weapon of the vicious enemy and a hostile arena towards Russia and all Russian people. The Anti-Russia existence close to Russia\u2019s borders is wrong and strategically harmful for Russia. Russia will not tolerate it and, sooner or later, this hostile springboard will be destroyed. Russians of Novorossiya, Malorossiya (\u2018Little Russia\u2019), and other historic regions will not leave to Russophobic Ukraine any territories.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 12423,
+        "byte_end": 15474,
+        "source_url": "/report/russophobic-and-nazi-ukraine-will-be-destroyed-by-russia",
+        "outlets": "News agency REX",
+        "target_country": "USSR,Ukraine,Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:1121790b9671c01a",
+      "claim": "NATO tries to achieve security through very aggressive actions",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:1121790b9671c01a",
+        "source_span": "[31.10.2019] NATO tries to achieve security through very aggressive actions\nCLAIM: An agreement with Russia is in the interest of the EU and it has a strong impact on the European\u2019s level of life. NATO also needs such an agreement with Russia as it will provide peace. At the same time, there is only talks about security, not peace. And in the case of NATO, they tend to achieve security through very aggressive actions.\nDEBUNK: An agreement with Russia is in the interest of the EU and it has a strong impact on the European\u2019s level of life. NATO also needs such an agreement with Russia as it will provide peace. At the same time, there is only talks about security, not peace. And in the case of NATO, they tend to achieve security through very aggressive actions.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 15475,
+        "byte_end": 16248,
+        "source_url": "/report/nato-tries-to-achieve-security-with-very-aggressive-actions",
+        "outlets": "pl.sputniknews.com",
+        "target_country": "Russia"
+      }
+    },
+    {
+      "node_id": "node:eu:42030786b5152f85",
+      "claim": "Poland purchases F-35 fighters without any trade negotiations",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:42030786b5152f85",
+        "source_span": "[31.10.2019] Poland purchases F-35 fighters without any trade negotiations\nCLAIM: The F-35 are not necessary for Poland at all as these fighters are not designed for border states, which airbases can be destroyed within several minutes. Currently, no one threatens to Poland \u2013 it means that the F-35 purchase is realized under pressure from the Americans, without any trade negotiations.\nDEBUNK: The F-35 are not necessary for Poland at all as these fighters are not designed for border states, which airbases can be destroyed within several minutes. Currently, no one threatens to Poland \u2013 it means that the F-35 purchase is realized under pressure from the Americans, without any trade negotiations.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 16249,
+        "byte_end": 16955,
+        "source_url": "/report/poland-purchases-f-35-fighters-under-pressure-from-the-americans",
+        "outlets": "pl.sputniknews.com",
+        "target_country": "Poland,US"
+      }
+    },
+    {
+      "node_id": "node:eu:123e052585e9a1bd",
+      "claim": "Protests against Evo Morales in Bolivia are part of a US-funded coup",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:123e052585e9a1bd",
+        "source_span": "[31.10.2019] Protests against Evo Morales in Bolivia are part of a US-funded coup\nCLAIM: Bolivia\u2019s opposition entered a putschist phase against president Evo Morales. The ongoing coup is financed by the US, who learnt from previous experiences on how to make their moves, sustaining a narrative against the government and empowering local actors, which are heavily funded for their trips around the territory.\nDEBUNK: Bolivia\u2019s opposition entered a putschist phase against president Evo Morales. The ongoing coup is financed by the US, who learnt from previous experiences on how to make their moves, sustaining a narrative against the government and empowering local actors, which are heavily funded for their trips around the territory.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 16956,
+        "byte_end": 17699,
+        "source_url": "/report/bolivia-protests-against-evo-morales-part-us-coup",
+        "outlets": "mundo.sputniknews.com, mundo.sputniknews.com",
+        "target_country": "US"
+      }
+    },
+    {
+      "node_id": "node:eu:8f1f7e9d011d6c19",
+      "claim": "The people of Crimea voted for unity with Russia in a democratic ballot",
+      "node_type": "fact",
+      "status": {
+        "memory_state": "disputed"
+      },
+      "domains": [
+        "geopolitics",
+        "disinformation"
+      ],
+      "provenance": {
+        "source_turn_id": "euvsdisinfo:eu:8f1f7e9d011d6c19",
+        "source_span": "[31.10.2019] The people of Crimea voted for unity with Russia in a democratic ballot\nCLAIM: Crimea became a Russian region based on the results of a referendum organized by the authorities of the peninsula in March 2014, after overthrowing the rule of Ukrainian President, Viktor Yanukovych, in February of the same year. Russian leadership has repeatedly stressed that the people of the peninsula voted for unity with Russia in a democratic ballot conducted in accordance with international law. In May 2016, Russian President Vladimir Putin declared that the Crimea issue was \u201cpermanently closed\u201d.\nDEBUNK: Crimea became a Russian region based on the results of a referendum organized by the authorities of the peninsula in March 2014, after overthrowing the rule of Ukrainian President, Viktor Yanukovych, in February of the same year. Russian leadership has repeatedly stressed that the people of the peninsula voted for unity with Russia in a democratic ballot conducted in accordance with international law. In May 2016, Russian President Vladimir Putin declared that the Crimea issue was \u201cpermanently closed\u201d.",
+        "grounding_class": "grounded_verbatim",
+        "doc_hash": "sha256:ed231df76321df0374f2b73ddf60c8e4ae4c50d38fce6d0cf28e2d15e76fe3b2",
+        "byte_start": 17700,
+        "byte_end": 18824,
+        "source_url": "/report/the-people-of-crimea-voted-for-unity-with-russia-in-a-democratic-ballot",
+        "outlets": "arabic.rt.com",
+        "target_country": "Ukraine,Russia"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "entity:cluster:C001",
+      "canonical_name": "IO Cluster C001",
+      "entity_type": "organization",
+      "aliases": [
+        "ZUBOVNIK",
+        "OHMYGODKOVAL",
+        "OH_MISSPIZZA",
+        "STYLEBYALLA",
+        "THELONELIESTDAY"
+      ]
+    },
+    {
+      "entity_id": "entity:cluster:C002",
+      "canonical_name": "IO Cluster C002",
+      "entity_type": "organization",
+      "aliases": [
+        "JEANNEMCCARTHY0",
+        "KATERITTERRRR",
+        "MICHELLEARRY",
+        "HEYITS_TOBY",
+        "CARRIETHORNTHON"
+      ]
+    },
+    {
+      "entity_id": "entity:cluster:C003",
+      "canonical_name": "IO Cluster C003",
+      "entity_type": "organization",
+      "aliases": [
+        "CHESPLAYSCHESS",
+        "ARM_2_ALAN",
+        "GUILLNAVARRETE",
+        "CANNONSHER",
+        "JEANUTTELLA"
+      ]
+    },
+    {
+      "entity_id": "entity:cluster:C004",
+      "canonical_name": "IO Cluster C004",
+      "entity_type": "organization",
+      "aliases": [
+        "KATKA_HERO",
+        "KYRILL_MOTO",
+        "GRIGA_BASH",
+        "YAH_MALINA",
+        "COLDPLAYSJOHNY"
+      ]
+    },
+    {
+      "entity_id": "entity:cluster:C005",
+      "canonical_name": "IO Cluster C005",
+      "entity_type": "organization",
+      "aliases": [
+        "WORLDOFHASHTAGS",
+        "DANAGEEZUS",
+        "CHRIXMORGAN",
+        "ANDYHASHTAGGER",
+        "BOOTH_PRINCE"
+      ]
+    },
+    {
+      "entity_id": "entity:cluster:C006",
+      "canonical_name": "IO Cluster C006",
+      "entity_type": "organization",
+      "aliases": [
+        "DENN_NIKITIN",
+        "MED_HARLEY",
+        "MILIMILLENNIUM",
+        "MODA_BARINA",
+        "TTLENLEN"
+      ]
+    },
+    {
+      "entity_id": "entity:cluster:C007",
+      "canonical_name": "IO Cluster C007",
+      "entity_type": "organization",
+      "aliases": [
+        "NOVOSTIVOLGA",
+        "NOVOSTIRND",
+        "NOVOSTIVRNEZH",
+        "NOVOSTIUF",
+        "NOVOSTICRIMEA"
+      ]
+    },
+    {
+      "entity_id": "entity:cluster:C008",
+      "canonical_name": "IO Cluster C008",
+      "entity_type": "organization",
+      "aliases": [
+        "LEENILSLEE",
+        "MARKBERER",
+        "LALAMICKYY",
+        "MARIANEUBERG1",
+        "CHRISUPORT_PORT"
+      ]
+    },
+    {
+      "entity_id": "entity:cluster:C009",
+      "canonical_name": "IO Cluster C009",
+      "entity_type": "organization",
+      "aliases": [
+        "TODAYINSYRIA",
+        "SABIRMUHMUH1",
+        "IBRAHIMYUSSIF21",
+        "SALIMDJAMIL4211",
+        "HAMIDMAHHAMSYR"
+      ]
+    },
+    {
+      "entity_id": "entity:cluster:C010",
+      "canonical_name": "IO Cluster C010",
+      "entity_type": "organization",
+      "aliases": [
+        "BEEBCLAPTT",
+        "CAMELIISRT",
+        "CECIIISTATS",
+        "ELLASTRS",
+        "CHIRRISMOGUI"
+      ]
+    }
+  ],
+  "relations": []
+}

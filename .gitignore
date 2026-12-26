@@ -1,0 +1,29 @@
+# Raw data and large derived files (never commit raw third-party datasets)
+data/raw/
+data/processed/*
+!data/processed/detection/
+data/processed/detection/*
+!data/processed/detection/cluster_network.png
+!data/processed/detection/clusters.csv
+!data/processed/detection/summary.json
+!data/processed/detection/control_comparison.json
+!data/processed/verification/
+data/processed/verification/*
+!data/processed/verification/stix_bundle.json
+!data/processed/verification/fmp_snapshot.json
+!data/processed/verification/fireweed_live_demo.json
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

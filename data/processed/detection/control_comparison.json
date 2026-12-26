@@ -1,0 +1,21 @@
+{
+  "parameters": {
+    "window_seconds": 300,
+    "min_shared_events": 5,
+    "max_url_freq": 50
+  },
+  "ira_archive": {
+    "posts": 2944815,
+    "actors": 2843,
+    "edges": 19851,
+    "total_co_post_events": 709441,
+    "edges_per_1k_actors": 6982.41
+  },
+  "external_control_elections": {
+    "posts": 176723,
+    "actors": 1984,
+    "edges": 0,
+    "total_co_post_events": 0,
+    "edges_per_1k_actors": 0.0
+  }
+}

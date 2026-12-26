@@ -1,0 +1,351 @@
+{
+  "type": "bundle",
+  "id": "bundle--6464375c-191f-588b-bcae-307b8170322c",
+  "objects": [
+    {
+      "type": "campaign",
+      "spec_version": "2.1",
+      "id": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IRA Synchronized URL Co-Posting (FiveThirtyEight/Clemson Archive)",
+      "description": "Coordinated URL co-posting across 1539 accounts, 19851 edges, and 56 communities (window=300s, min_events=5). 19744/19851 edges occur within the same operational account category.",
+      "labels": [
+        "information-operation",
+        "cib",
+        "public-archive"
+      ]
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--8e0bed6b-b7eb-5509-b1f1-89e7cff43752",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C001 (NonEnglish)",
+      "identity_class": "group",
+      "description": "825 accounts, 14869 edges, 109471 synchronized co-posts, density=0.0437. Top handles: ZUBOVNIK, OHMYGODKOVAL, OH_MISSPIZZA, STYLEBYALLA, THELONELIESTDAY.",
+      "labels": [
+        "category:NonEnglish",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--07422545-de16-5ff6-a71d-37542bc49639",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--8e0bed6b-b7eb-5509-b1f1-89e7cff43752",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C001 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--214c4c6c-8bcb-57e6-b5c8-17b0c8ac3ae8",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C002 (RightTroll)",
+      "identity_class": "group",
+      "description": "112 accounts, 761 edges, 12081 synchronized co-posts, density=0.1224. Top handles: JEANNEMCCARTHY0, KATERITTERRRR, MICHELLEARRY, HEYITS_TOBY, CARRIETHORNTHON.",
+      "labels": [
+        "category:RightTroll",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1f80defb-731c-5dec-b3bd-f732ea30dac9",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--214c4c6c-8bcb-57e6-b5c8-17b0c8ac3ae8",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C002 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--db2fdfe9-ab8f-5409-b72c-0a4054c09ef4",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C003 (LeftTroll)",
+      "identity_class": "group",
+      "description": "106 accounts, 1030 edges, 33435 synchronized co-posts, density=0.1851. Top handles: CHESPLAYSCHESS, ARM_2_ALAN, GUILLNAVARRETE, CANNONSHER, JEANUTTELLA.",
+      "labels": [
+        "category:LeftTroll",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--35e42ec7-c71a-5275-b683-98e13e944341",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--db2fdfe9-ab8f-5409-b72c-0a4054c09ef4",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C003 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--ba401209-e4ec-5468-a4b8-5d13d2f7afe7",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C004 (NonEnglish)",
+      "identity_class": "group",
+      "description": "74 accounts, 455 edges, 3530 synchronized co-posts, density=0.1685. Top handles: KATKA_HERO, KYRILL_MOTO, GRIGA_BASH, YAH_MALINA, COLDPLAYSJOHNY.",
+      "labels": [
+        "category:NonEnglish",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--3459dfd7-bb84-5939-974c-4698b7fa80d8",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--ba401209-e4ec-5468-a4b8-5d13d2f7afe7",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C004 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--b740a0d5-158b-5453-a4b5-a2c0d06d9dc3",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C005 (HashtagGamer)",
+      "identity_class": "group",
+      "description": "70 accounts, 699 edges, 13983 synchronized co-posts, density=0.2894. Top handles: WORLDOFHASHTAGS, DANAGEEZUS, CHRIXMORGAN, ANDYHASHTAGGER, BOOTH_PRINCE.",
+      "labels": [
+        "category:HashtagGamer",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--bc3369d6-0b00-59f1-9814-f265182f5485",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--b740a0d5-158b-5453-a4b5-a2c0d06d9dc3",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C005 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--292d8417-172b-5a0a-b6df-0fdd1e1797d8",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C006 (NonEnglish)",
+      "identity_class": "group",
+      "description": "46 accounts, 535 edges, 15284 synchronized co-posts, density=0.5169. Top handles: DENN_NIKITIN, MED_HARLEY, MILIMILLENNIUM, MODA_BARINA, TTLENLEN.",
+      "labels": [
+        "category:NonEnglish",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2a8eeb8e-ab84-533c-b1ee-b9c8ba6deb1b",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--292d8417-172b-5a0a-b6df-0fdd1e1797d8",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C006 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--c3f2cb52-fd39-5211-bbc9-d711d0ededcd",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C007 (NonEnglish)",
+      "identity_class": "group",
+      "description": "39 accounts, 619 edges, 11340 synchronized co-posts, density=0.8354. Top handles: NOVOSTIVOLGA, NOVOSTIRND, NOVOSTIVRNEZH, NOVOSTIUF, NOVOSTICRIMEA.",
+      "labels": [
+        "category:NonEnglish",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--faa46c4a-fd30-5586-b800-878cfdb04589",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--c3f2cb52-fd39-5211-bbc9-d711d0ededcd",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C007 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--92f668ad-9940-5044-a570-86ce39604bd0",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C008 (NonEnglish)",
+      "identity_class": "group",
+      "description": "38 accounts, 82 edges, 1431 synchronized co-posts, density=0.1166. Top handles: LEENILSLEE, MARKBERER, LALAMICKYY, MARIANEUBERG1, CHRISUPORT_PORT.",
+      "labels": [
+        "category:NonEnglish",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--fa026133-1ac1-5031-ae61-5e040166af91",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--92f668ad-9940-5044-a570-86ce39604bd0",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C008 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--b26881e9-683a-5f22-8751-8969bf524e74",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C009 (NonEnglish)",
+      "identity_class": "group",
+      "description": "26 accounts, 104 edges, 691 synchronized co-posts, density=0.32. Top handles: TODAYINSYRIA, SABIRMUHMUH1, IBRAHIMYUSSIF21, SALIMDJAMIL4211, HAMIDMAHHAMSYR.",
+      "labels": [
+        "category:NonEnglish",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--345fd4bd-0031-5186-bf89-66fbea1c076a",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--b26881e9-683a-5f22-8751-8969bf524e74",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C009 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--f1ccd31d-e199-5282-8655-010ced58a956",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "IO Cluster C010 (RightTroll)",
+      "identity_class": "group",
+      "description": "25 accounts, 275 edges, 475967 synchronized co-posts, density=0.9167. Top handles: BEEBCLAPTT, CAMELIISRT, CECIIISTATS, ELLASTRS, CHIRRISMOGUI.",
+      "labels": [
+        "category:RightTroll",
+        "detected-cluster"
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--1d970830-d8c4-51c0-bacd-9b2c5178f7a9",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "attributed-to",
+      "source_ref": "identity--f1ccd31d-e199-5282-8655-010ced58a956",
+      "target_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "description": "Cluster C010 exhibits synchronized co-posting within the IRA archive."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e0df87a2-6cdd-575d-8883-6ada4ae0ec2e",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "T0049: Flooding the Information Space",
+      "description": "High-volume synchronized URL co-posting within 300-second windows (e.g., C010 density 0.9167).",
+      "external_references": [
+        {
+          "source_name": "DISARM",
+          "external_id": "T0049",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/tree/main/DISARM_MASTER_DATA"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--a234f5d3-2d2e-576b-b663-b04027371874",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "uses",
+      "source_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "target_ref": "attack-pattern--e0df87a2-6cdd-575d-8883-6ada4ae0ec2e",
+      "description": "High-volume synchronized URL co-posting within 300-second windows (e.g., C010 density 0.9167)."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--b44f8166-9a00-5f11-b233-0f98f863d63e",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "T0084: Amplify Existing Narrative",
+      "description": "Accounts repeatedly co-share identical URLs across tightly coupled cliques.",
+      "external_references": [
+        {
+          "source_name": "DISARM",
+          "external_id": "T0084",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/tree/main/DISARM_MASTER_DATA"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--ca02f2da-b128-5b1a-91d6-a99da9f6bf9c",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "uses",
+      "source_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "target_ref": "attack-pattern--b44f8166-9a00-5f11-b233-0f98f863d63e",
+      "description": "Accounts repeatedly co-share identical URLs across tightly coupled cliques."
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--9a634ac8-441e-546e-aa8e-aa003a329af6",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "name": "T0042: Develop Persona / Establish Assets",
+      "description": "99.5% of co-posting edges stay inside the same operational account category (RightTroll, LeftTroll, NonEnglish).",
+      "external_references": [
+        {
+          "source_name": "DISARM",
+          "external_id": "T0042",
+          "url": "https://github.com/DISARMFoundation/DISARMframeworks/tree/main/DISARM_MASTER_DATA"
+        }
+      ]
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--7c646d04-1f7e-5f19-b6bf-c5f9df022c66",
+      "created": "2026-12-26T18:19:34.000Z",
+      "modified": "2026-12-26T18:19:34.000Z",
+      "relationship_type": "uses",
+      "source_ref": "campaign--f517800f-15ec-5829-a03e-c5e05020936a",
+      "target_ref": "attack-pattern--9a634ac8-441e-546e-aa8e-aa003a329af6",
+      "description": "99.5% of co-posting edges stay inside the same operational account category (RightTroll, LeftTroll, NonEnglish)."
+    }
+  ]
+}
