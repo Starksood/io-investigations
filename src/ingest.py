@@ -222,16 +222,29 @@ def ingest_euvsdisinfo(con: duckdb.DuckDBPyConnection) -> None:
         col_names = [r[0] for r in cols_info]
         lower_map = {c.lower(): c for c in col_names}
 
-        def pick(*options: str) -> str | None:
+        def pick(*options: str, exclude: set[str] | None = None) -> str | None:
+            blocked = {e.strip('"').lower() for e in (exclude or set()) if e}
+            # Exact match first so "information" resolves to "Information", not "Disinformation".
+            for opt in options:
+                if opt in lower_map and opt not in blocked:
+                    return f'"{lower_map[opt]}"'
             for opt in options:
                 for lc, real in lower_map.items():
+                    if lc in blocked:
+                        continue
                     if opt in lc:
                         return f'"{real}"'
             return None
 
         title_col = pick("title")
         claim_col = pick("summary", "claim", "disinfo", "description")
-        disproof_col = pick("disproof", "response", "debunk", "refutation", "information")
+        disproof_col = pick(
+            "disproof", "response", "debunk", "refutation", "information",
+            exclude={claim_col} if claim_col else None,
+        )
+        assert claim_col != disproof_col or claim_col is None, (
+            f"Claim and disproof columns collided on {claim_col}"
+        )
         date_col = pick("date")
         outlet_col = pick("outlet", "source", "media")
         country_col = pick("country", "target")
